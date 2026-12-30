@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "note": "المحتوى الموسمي لكشكول. التطبيق بيقرا الملف ده من غير أي نسخة جديدة. enabled=false معناه مخفي. window.start/end تواريخ ميلادية صريحة، أو hijri_start/hijri_end زي \"9-1\" لأول رمضان.",
+  "seasons": [
+    {
+      "id": "ramadan",
+      "title": "رمضان كريم",
+      "body": "شهر الخير — قسّم مصروف الشهر على الأسابيع قبل ما يبدأ.",
+      "icon": "moon",
+      "surface": "banner",
+      "order": 10,
+      "enabled": false,
+      "window": {"hijri_start": "9-1", "hijri_end": "9-30"},
+      "sections": [
+        {"title": "خطة الشهر", "body": "حدّد ميزانية الأكل والهدايا قبل أول يوم، وشوفها في الموازنات."},
+        {"title": "الزكاة", "body": "الزكاة بتتحسب على اللي عدّى عليه الحول — الحاسبة في «الذهب والزكاة»."}
+      ]
+    },
+    {
+      "id": "eid_fitr",
+      "title": "عيد فطر سعيد",
+      "body": "العيدية والنقوط في الكراسة الصفراء.",
+      "icon": "gift",
+      "surface": "popup",
+      "order": 20,
+      "enabled": false,
+      "window": {"hijri_start": "10-1", "hijri_end": "10-3"}
+    },
+    {
+      "id": "dhul_hijjah",
+      "title": "عشر ذي الحجة",
+      "body": "أيام مباركة — سجّل الأضحية والصدقات في مصروفها.",
+      "icon": "star",
+      "surface": "banner",
+      "order": 30,
+      "enabled": false,
+      "window": {"hijri_start": "12-1", "hijri_end": "12-10"}
+    },
+    {
+      "id": "back_to_school",
+      "title": "رجوع المدارس",
+      "body": "مصروف المدارس على الشهور الجاية.",
+      "icon": "school",
+      "surface": "screen",
+      "order": 40,
+      "enabled": false,
+      "window": {"start": "2027-08-20", "end": "2027-09-15"},
+      "sections": [
+        {"title": "قسّطها", "body": "لو المصروف كبير، عمله مصروف متكرر على ٣ شهور."}
+      ]
+    }
+  ]
+}
